@@ -1,6 +1,8 @@
 ## Install archetype to local machine
-1. mvn clean install
-2. mvn install archetype:update-local-catalog
+1. git clone git@github.com:Microsoft/azure-maven-archetypes.git
+2. cd azure-maven-archetypes
+3. mvn clean install
+4. mvn install archetype:update-local-catalog
 
 ## Generate archetype
 mvn archetype:generate -DarchetypeGroupId=com.microsoft.azure -DarchetypeArtifactId=azure-functions-archetype DarchetypeVersion={NEWEST_VERSION}
