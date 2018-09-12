@@ -33,5 +33,6 @@
 ## Generate archetype
 1. Run `mvn archetype:generate -DarchetypeGroupId=com.microsoft.azure -DarchetypeArtifactId=azure-functions-archetype -DarchetypeVersion={version}`
 2. The user can specify the resource group
+3. Archetype should check whether artifactId and groupId follows pattern `[A-Za-z0-9_\-\.]+`
 
 ## Test according to the [Test Plan for Maven plugin](https://github.com/Microsoft/azure-maven-plugins/wiki/Test-Plan-for-Function)
